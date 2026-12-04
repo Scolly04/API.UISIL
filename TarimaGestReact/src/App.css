@@ -1494,3 +1494,518 @@ tbody tr:hover {
 .quick-access-grid button:hover span {
   background: #c19a70;
 }
+
+
+/* =========================================
+   21. RESPONSIVE: PANTALLAS MEDIANAS
+========================================= */
+
+@media (max-width: 1100px) {
+  .sidebar {
+    flex-basis: 225px;
+    width: 225px;
+  }
+
+  .management,
+  .content-grid,
+  .clientes-contenido {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-stats,
+  .summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quick-access-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   22. RESPONSIVE: TABLETAS Y CELULARES
+========================================= */
+
+@media (max-width: 700px) {
+  .admin-layout {
+    display: block;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 14px;
+  }
+
+  .sidebar-brand {
+    padding: 0 3px 12px;
+  }
+
+  .sidebar-divider,
+  .sidebar-label,
+  .sidebar-spacer,
+  .sidebar-account,
+  .sidebar-version {
+    display: none;
+  }
+
+  .sidebar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .nav-item {
+    flex: 1 1 120px;
+    justify-content: center;
+    min-height: 42px;
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .sidebar-logout {
+    margin-top: 10px;
+    min-height: 38px;
+  }
+
+  .admin-topbar {
+    flex-wrap: wrap;
+    min-height: 82px;
+    padding: 16px 18px;
+  }
+
+  .topbar-heading h1 {
+    font-size: 18px;
+  }
+
+  .topbar-status {
+    font-size: 10px;
+  }
+
+  .admin-content,
+  .module-content {
+    padding: 20px 14px 32px;
+  }
+
+  .welcome-panel {
+    min-height: 120px;
+    padding: 20px;
+  }
+
+  .welcome-panel h2 {
+    font-size: 19px;
+  }
+
+  .welcome-mark {
+    flex-basis: 52px;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    font-size: 17px;
+  }
+
+  .dashboard-stats,
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .form-card,
+  .table-card,
+  .clientes-formulario,
+  .clientes-tabla,
+  .ventas-historial {
+    padding: 17px;
+  }
+
+  .table-tools {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .result-count {
+    text-align: right;
+  }
+
+  .table-heading,
+  .clientes-header,
+  .clientes-tabla-titulo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .clientes-page {
+    padding: 0;
+  }
+
+  .alquileres-header,
+  .devoluciones-header,
+  .reparaciones-header,
+  .ventas-header,
+  .movimientos-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 21px;
+  }
+
+  .alquileres-header h2,
+  .devoluciones-header h2,
+  .reparaciones-header h2,
+  .ventas-header h2,
+  .movimientos-header h2 {
+    font-size: 20px;
+  }
+
+  .form-row,
+  .devolucion-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .devolucion-detalles .campo-completo {
+    grid-column: auto;
+  }
+
+  .pedido-linea {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-access-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .quick-access {
+    padding: 18px;
+  }
+
+  .login-card {
+    padding: 35px 25px;
+  }
+}
+
+/* =========================================
+   23. RESPONSIVE: CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 450px) {
+  .login-page {
+    padding: 15px;
+  }
+
+  .login-card {
+    padding: 30px 21px;
+  }
+
+  .topbar-status {
+    display: none;
+  }
+
+  .topbar-heading h1 {
+    font-size: 16px;
+  }
+
+  .welcome-panel {
+    align-items: flex-start;
+  }
+
+  .welcome-mark {
+    display: none;
+  }
+
+  .table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .refresh-button {
+    align-self: flex-start;
+  }
+
+  .actions,
+  .clientes-acciones {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .quick-access-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-access-grid button {
+    min-height: 55px;
+  }
+
+  .clientes-resumen {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .summary-card {
+    padding: 16px;
+  }
+
+  .form-card,
+  .table-card,
+  .clientes-formulario,
+  .clientes-tabla {
+    padding: 14px;
+  }
+}
+
+/* =========================================
+   24. ACABADOS GENERALES
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  transition:
+    border-color .18s ease,
+    box-shadow .18s ease,
+    background .18s ease;
+}
+
+button:active:not(:disabled) {
+  transform: scale(.98);
+}
+
+.table-container::-webkit-scrollbar,
+.clientes-scroll::-webkit-scrollbar,
+.pedidos-tabla-scroll::-webkit-scrollbar,
+.movimientos-tabla::-webkit-scrollbar {
+  height: 7px;
+}
+
+.table-container::-webkit-scrollbar-thumb,
+.clientes-scroll::-webkit-scrollbar-thumb,
+.pedidos-tabla-scroll::-webkit-scrollbar-thumb,
+.movimientos-tabla::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: #b69a7b;
+}
+
+.table-container::-webkit-scrollbar-track,
+.clientes-scroll::-webkit-scrollbar-track,
+.pedidos-tabla-scroll::-webkit-scrollbar-track,
+.movimientos-tabla::-webkit-scrollbar-track {
+  border-radius: 10px;
+  background: #eee5da;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}
+
+
+/* =========================================
+   TARIMAGEST - DISEÑO MADERA OSCURA
+   ========================================= */
+
+:root {
+  --madera-oscura: #382219;
+  --madera: #69432D;
+  --nogal: #815638;
+  --caramelo: #B47A45;
+  --beige: #D9C3A2;
+  --fondo: #F0E7D8;
+  --marfil: #FAF6EF;
+  --texto: #302219;
+  --texto-suave: #756354;
+}
+
+/* FONDO GENERAL */
+body {
+  background: var(--fondo) !important;
+  color: var(--texto);
+}
+
+/* MENÚ LATERAL */
+.admin-sidebar,
+.sidebar {
+  background: var(--madera-oscura) !important;
+  color: #F8EFE2 !important;
+  border-right: 1px solid #815638;
+}
+
+.admin-sidebar h1,
+.admin-sidebar h2,
+.admin-sidebar p,
+.sidebar h1,
+.sidebar h2,
+.sidebar p {
+  color: #F8EFE2 !important;
+}
+
+.admin-sidebar a,
+.admin-sidebar button,
+.sidebar a,
+.sidebar button {
+  color: #E8D8C3 !important;
+}
+
+.admin-sidebar button:hover,
+.sidebar button:hover {
+  background: #69432D !important;
+  color: #FFFFFF !important;
+}
+
+.admin-sidebar button.active,
+.sidebar button.active {
+  background: #B47A45 !important;
+  color: #FFFFFF !important;
+}
+
+/* ENCABEZADOS */
+.admin-topbar,
+.admin-header {
+  background: #FAF6EF !important;
+  border-bottom: 2px solid #D9C3A2 !important;
+  color: var(--madera-oscura) !important;
+}
+
+h1, h2, h3, h4 {
+  color: var(--madera-oscura);
+}
+
+/* CONTENIDO */
+.admin-main,
+.admin-content,
+.module-content {
+  background: var(--fondo);
+}
+
+/* TARJETAS */
+.stat-card,
+.form-card,
+.table-card,
+.card,
+.dashboard-card {
+  background: var(--marfil) !important;
+  border: 1px solid #D9C3A2 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 5px 15px rgba(56, 34, 25, 0.10) !important;
+  color: var(--texto) !important;
+}
+
+/* BOTONES */
+button,
+.primary-button,
+.btn-primary {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.primary-button,
+.btn-primary,
+button[type="submit"] {
+  background: var(--madera) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--madera) !important;
+  border-radius: 7px;
+}
+
+.primary-button:hover,
+.btn-primary:hover,
+button[type="submit"]:hover {
+  background: var(--caramelo) !important;
+}
+
+.btn-secondary,
+.cancel-button {
+  background: #E5D5BE !important;
+  color: var(--madera-oscura) !important;
+  border: 1px solid #C5A987 !important;
+}
+
+.btn-delete,
+.btn-danger,
+.delete-button {
+  background: #8D352B !important;
+  color: white !important;
+}
+
+/* TABLAS */
+table {
+  background: var(--marfil);
+  color: var(--texto);
+  border-collapse: collapse;
+}
+
+thead,
+table thead {
+  background: var(--madera-oscura) !important;
+  color: #FFFFFF !important;
+}
+
+thead th {
+  background: var(--madera-oscura) !important;
+  color: #FFFFFF !important;
+}
+
+tbody tr:nth-child(even) {
+  background: #F0E7D8;
+}
+
+tbody tr:nth-child(odd) {
+  background: #FAF6EF;
+}
+
+tbody td {
+  color: var(--texto);
+  border-bottom: 1px solid #E0D0B9;
+}
+
+/* CAMPOS */
+input,
+select,
+textarea {
+  background: #FFFCF7 !important;
+  color: var(--texto) !important;
+  border: 1px solid #C9B293 !important;
+  border-radius: 7px !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--caramelo) !important;
+  box-shadow: 0 0 0 3px rgba(180, 122, 69, 0.16);
+}
+
+/* ETIQUETAS Y TEXTOS */
+label,
+.stat-label,
+.stat-description {
+  color: var(--texto-suave);
+}
+
+/* MENSAJES */
+.message,
+.dashboard-message {
+  border-radius: 8px;
+}
+
+/* DETALLES VISUALES */
+hr {
+  border-color: #D9C3A2;
+}
+
+a {
+  color: var(--nogal);
+}
+
+a:hover {
+  color: var(--caramelo);
+}
